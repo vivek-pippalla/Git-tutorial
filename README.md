@@ -1,1 +1,1 @@
-# Git-tutorial
+# Git-tutorial of developer B
